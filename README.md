@@ -1,38 +1,40 @@
-# 👋 Olá! Seja bem-vindo(a) ao meu perfil
+# Olá! Eu sou o Vinícius César 👋
 
-Este é o meu espaço digital, onde compartilho projetos, ideias e soluções de programação que desenvolvi ao longo da jornada acadêmica e pessoal.
+**Desenvolvedor de Software | Back-end & Automação**  
+📍 Curitiba, PR — Brasil | 🎓 Ciência da Computação (Último Semestre — Universidade Positivo)
 
----
+Atuo com desenvolvimento **Back-end** e **Automação de Processos (RPA)**, construindo APIs RESTful, sistemas orientados a objetos e integrações com bancos de dados relacionais. Também tenho **1 ano de experiência como Instrutor de Programação**, ensinando lógica e Python — o que fortaleceu minha didática, comunicação técnica e resolução de problemas.
 
-## 🚀 Projetos desenvolvidos
-
-- **OCR + Autodigitação**: Script utilizando Tesseract + PyAutoGUI para capturar texto da tela e digitar automaticamente. Ideal para automações.
-- **Gerenciamento de Biblioteca em Java**: Projeto com herança, polimorfismo, abstração e encapsulamento. Estrutura robusta e organizada.
-- **E-commerce com Node.js + Sequelize**: Sistema completo com carrinho de compras, gerenciamento de produtos e módulo de pagamento.
-- **Machine Learning com Perceptron**: Modelo preditivo de previsao de preços FIPE.
-- **Automação com Java e Terminal**: CRUD completo, logs, e gerenciamento de usuários via terminal.
+🔎 *Disponível para oportunidades de Estágio, Júnior ou Freelance em Back-end e Automação.*
 
 ---
 
-## 🎮 JOGOS CRIADOS
+## 🚀 Projetos em Destaque
 
-- **Captain's Reserve**: Um **roguelike isométrico** que pode ser jogado [aqui](https://gx.games/pt-br/games/hud1g9/captain-s-reserve/).
-- **Running on Eggshells**: Um **infinite runner** criado em uma Game Jam internacional, que ficou em 39º lugar entre 300 jogos. Você pode jogar [aqui](https://ziggerbr.itch.io/running-on-eggshells).
-  
----
+### Back-end, Automação & Software
+- **[Auto OCR Typer](https://github.com/vinicfmadeira/auto-ocr-typer)** — Automação (RPA) em **Python** usando **Tesseract OCR** e **PyAutoGUI** para capturar texto da tela e realizar digitação autônoma.
+- **[Gerenciamento de Biblioteca](https://github.com/vinicfmadeira/gerenciamento_biblioteca)** — Sistema corporativo/acadêmico em **Java** aplicando POO avançada, regras de acervo e níveis de acesso (Usuário e Administrador).
+- **[App RPG Old Dragon 2](https://github.com/vinicfmadeira/jogoAndroidFacul)** — Aplicativo Android nativo em **Kotlin** com Jetpack Compose e arquitetura MVC para fichas de personagens e simulador de batalhas.
+- **[Validador Formal](https://github.com/vinicfmadeira/validador_formal)** — Projeto em **Python** voltado para validação formal.
 
-## 💡 Habilidades técnicas
-
-- Linguagens: **Python**, **Java**, **C**, **GML**, **JavaScript**, **SQL**
-- Ferramentas: **Git**, **Tesseract OCR**, **PyAutoGUI**, **Sequelize**, **Express**, **MySQL**, **GameMaker Studio**, **Jupyter**
-- Conceitos: **POO**, **Redes Neurais**, **Grafos**, **Automação**, **OCR**, **Desenvolvimento Web e Desktop**
-
----
-
-## 🔧 Em constante evolução
-
-Gosto de aprimorar sistemas, resolver problemas e encarar novos desafios na área da tecnologia. Sempre buscando melhorar e aprender algo novo.
+### 🎮 Jogos Publicados
+- **Running on Eggshells** — *Infinite Runner* desenvolvido para Game Jam internacional, conquistando o **39º lugar entre mais de 300 projetos** ([Jogar no itch.io](https://ziggerbr.itch.io/running-on-eggshells)) | [Repositório Pygame Zero](https://github.com/vinicfmadeira/pyzero-egg-survival).
+- **Captain's Reserve** — *Roguelike* isométrico desenvolvido em GML / GameMaker Studio com IA de inimigos e geração de mapas ([Jogar no GX.games](https://gx.games/pt-br/games/hud1g9/captain-s-reserve/)).
 
 ---
 
-Obrigado por visitar meu perfil!
+## 🛠️ Stack & Ferramentas
+
+- **Linguagens:** Python, Java, JavaScript (Node.js), Kotlin, SQL, C, GML
+- **Back-end & APIs:** REST APIs, FastAPI *(em estudo/projetos)*, Node.js, Express, Sequelize ORM
+- **Bancos de Dados:** MySQL, SQLite
+- **Automação & Dados:** Tesseract OCR, PyAutoGUI, Jupyter Notebook
+- **Ferramentas & Conceitos:** Git, GitHub, POO, Estruturas de Dados, Redes Neurais (MLP)
+
+---
+
+## 📫 Contato
+
+- **E-mail:** vinicius.madeira1010@hotmail.com
+- **LinkedIn:** *https://www.linkedin.com/in/vinicius-c%C3%A9sar-492355415/*
+- **Portfólio:** [minportifolio](https://github.com/vinicfmadeira/minportifolio)
